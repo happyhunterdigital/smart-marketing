@@ -207,6 +207,13 @@ export default function LandingPage() {
         </div>
         <div className="footer-bottom">
           <span>&copy; {new Date().getFullYear()} Happy Hunter Digital</span>
+          <button
+            type="button"
+            onClick={() => document.dispatchEvent(new Event('hh:open-consent'))}
+            style={{ background: 'none', border: 0, padding: 0, color: 'inherit', font: 'inherit', cursor: 'pointer' }}
+          >
+            Cookie settings
+          </button>
         </div>
       </footer>
 

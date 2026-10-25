@@ -6,6 +6,7 @@ import { useRouter } from 'next/router';
 import { firebaseAuth } from '../lib/firebase/config';
 import { useAuthState } from 'react-firebase-hooks/auth';
 import dynamic from 'next/dynamic';
+import CookieConsent from '../components/CookieConsent';
 const Chatbot = dynamic(() => import('../components/Chatbot').then(m => m.Chatbot), { ssr: false });
 
 export default function App({ Component, pageProps }: AppProps) {
@@ -74,6 +75,7 @@ export default function App({ Component, pageProps }: AppProps) {
     <>
       <Component {...pageProps} />
       <Chatbot />
+      <CookieConsent />
     </>
   );
 }
