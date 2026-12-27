@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import Link from 'next/link';
+import Head from 'next/head';
 import { firebaseAuth } from '../lib/firebase/config';
 import { onAuthStateChanged } from 'firebase/auth';
 import RoiCalculator from '../components/RoiCalculator';
@@ -19,6 +20,11 @@ export default function LandingPage() {
 
   return (
     <div className="page">
+      <Head>
+        <title>Happy Hunter Digital | Smart Marketing &amp; Web Development South Africa</title>
+        <meta name="description" content="Happy Hunter Digital builds fast, conversion-focused websites and marketing systems for South African businesses. Technical SEO, local visibility, CRM and measurable growth." />
+        <link rel="canonical" href="https://smart-marketing.web.app/" />
+      </Head>
       <div className="ambient" aria-hidden="true" />
       <div className="grain" aria-hidden="true" />
 
